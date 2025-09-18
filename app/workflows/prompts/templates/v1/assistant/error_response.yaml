@@ -1,0 +1,19 @@
+metadata:
+  name: error_response
+  version: "1.0"
+  type: assistant
+  description: "에러 응답 템플릿"
+  variables:
+    - error_type
+    - error_message
+  tags:
+    - error
+    - assistant
+
+template: |
+  I apologize, but I encountered an issue while processing your request.
+
+  Error Type: {error_type}
+  Details: {error_message}
+
+  Please try again or rephrase your request. If the problem persists, please contact support.

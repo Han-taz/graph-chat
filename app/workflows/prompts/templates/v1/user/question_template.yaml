@@ -1,0 +1,18 @@
+metadata:
+  name: question_template
+  version: "1.0"
+  type: user
+  description: "질문 템플릿"
+  variables:
+    - topic
+    - context
+  tags:
+    - question
+    - user
+
+template: |
+  Topic: {topic}
+
+  Context: {context}
+
+  Please provide a comprehensive answer to the above topic considering the given context.

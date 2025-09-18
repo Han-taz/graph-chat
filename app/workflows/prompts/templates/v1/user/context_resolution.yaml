@@ -1,0 +1,25 @@
+metadata:
+  name: context_resolution_user
+  version: "1.0"
+  type: user
+  description: "컨텍스트 해결을 위한 사용자 프롬프트 템플릿"
+  variables:
+    - history_text
+    - query
+    - references
+  tags:
+    - context
+    - resolution
+    - user
+
+template: |
+  Given the conversation history, rewrite the following query by replacing
+  pronouns and references with their specific meanings from the context.
+
+  Conversation history:
+  {history_text}
+
+  Current query: {query}
+  References to resolve: {references}
+
+  Rewritten query (be specific and complete):

@@ -1,0 +1,140 @@
+2025-09-14 00:39:32.575 | ERROR    | app.workflows.nodes.base:execute:125 | Node IntentRouter failed after 0.00s: Prompt not found: system/router
+2025-09-14 00:40:00.819 | ERROR    | app.workflows.nodes.base:execute:125 | Node IntentRouter failed after 0.00s: Missing required variable: '\n  "intent"'
+2025-09-14 20:49:55.040 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: 'LLMClient' object has no attribute 'model'
+2025-09-14 20:50:00.724 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: 'LLMClient' object has no attribute 'model'
+2025-09-14 20:50:03.184 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: 'LLMClient' object has no attribute 'model'
+2025-09-14 20:50:07.617 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: 'LLMClient' object has no attribute 'model'
+2025-09-14 20:50:10.120 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: 'LLMClient' object has no attribute 'model'
+2025-09-14 21:48:52.831 | ERROR    | app.db.pgvector_manager:_initialize_store:49 | PGVectorStore 초기화 실패: PGVectorStore.__init__() got an unexpected keyword argument 'connection'
+2025-09-14 21:49:10.894 | ERROR    | app.db.pgvector_manager:_initialize_store:48 | PGVectorStore 초기화 실패: type object 'PGVectorStore' has no attribute 'from_connection_string'
+2025-09-14 21:49:47.541 | ERROR    | app.db.pgvector_manager:_initialize_store:50 | PGVectorStore 초기화 실패: cannot import name 'PGVectorStore' from 'langchain_postgres.vectorstores' (/Users/kevin/project/chatbot-project/.venv/lib/python3.12/site-packages/langchain_postgres/vectorstores.py)
+2025-09-14 21:50:21.865 | ERROR    | app.db.pgvector_manager:_initialize_store:48 | PGVectorStore 초기화 실패: VectorStore() takes no arguments
+2025-09-14 21:51:06.644 | ERROR    | app.db.pgvector_manager:add_documents:68 | 문서 추가 실패: 'NoneType' object has no attribute 'add_documents'
+2025-09-14 21:54:34.803 | ERROR    | app.db.pgvector_manager:_initialize_store:64 | PGVectorStore 초기화 실패: Cannot run the event loop while another loop is running
+2025-09-14 21:55:28.270 | ERROR    | app.db.pgvector_manager:_initialize_store:58 | PGVectorStore 초기화 실패: the greenlet library is required to use this function. No module named 'greenlet'
+2025-09-14 21:55:39.881 | ERROR    | app.db.pgvector_manager:_initialize_store:58 | PGVectorStore 초기화 실패: (sqlalchemy.dialects.postgresql.asyncpg.Error) <class 'asyncpg.exceptions.FeatureNotSupportedError'>: extension "vector" is not available
+DETAIL:  Could not open extension control file "/usr/share/postgresql/16/extension/vector.control": No such file or directory.
+HINT:  The extension must first be installed on the system where PostgreSQL is running.
+[SQL: CREATE EXTENSION IF NOT EXISTS vector]
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-09-14 21:59:57.296 | ERROR    | app.db.pgvector_manager:add_documents:85 | 문서 추가 실패: 'NoneType' object has no attribute 'add_documents'
+2025-09-14 21:59:57.297 | ERROR    | app.db.pgvector_manager:similarity_search:141 | 유사도 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.workflows.nodes.document_search:process:88 | 문서 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.db.pgvector_manager:similarity_search:141 | 유사도 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.workflows.nodes.document_search:process:88 | 문서 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.db.pgvector_manager:similarity_search:141 | 유사도 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.workflows.nodes.document_search:process:88 | 문서 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.db.pgvector_manager:similarity_search:141 | 유사도 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.workflows.nodes.document_search:process:88 | 문서 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.db.pgvector_manager:similarity_search:141 | 유사도 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.workflows.nodes.document_search:process:88 | 문서 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 21:59:57.297 | ERROR    | app.db.pgvector_manager:similarity_search:141 | 유사도 검색 실패: 'NoneType' object has no attribute 'similarity_search'
+2025-09-14 22:05:06.913 | ERROR    | app.workflows.graphs.chat_workflow:stream:535 | 스트리밍 실행 실패: name 'all_results' is not defined
+2025-09-14 22:06:21.539 | ERROR    | app.db.pgvector_manager:_initialize_store:58 | PGVectorStore 초기화 실패: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.DuplicateTableError'>: relation "documents" already exists
+[SQL: CREATE TABLE "public"."documents"(
+            "langchain_id" UUID PRIMARY KEY,
+            "content" TEXT NOT NULL,
+            "embedding" vector(1536) NOT NULL
+            ,
+"langchain_metadata" JSON
+);]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-09-14 22:06:42.975 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - [{'error': {'code': 400, 'message': 'Expected string or list of content parts, got: {"question":"머신러닝이란 무엇인가요?","session_id":"test_session","user_id":"test_user"}', 'status': 'INVALID_ARGUMENT'}}]
+2025-09-14 22:06:45.852 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - [{'error': {'code': 400, 'message': 'Expected string or list of content parts, got: {"session_id":"test_session","question":"기계학습의 종류는?","user_id":"test_user"}', 'status': 'INVALID_ARGUMENT'}}]
+2025-09-14 22:06:49.020 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - [{'error': {'code': 400, 'message': 'Expected string or list of content parts, got: {"question":"지도학습과 비지도학습의 차이점은?","user_id":"test_user","session_id":"test_session"}', 'status': 'INVALID_ARGUMENT'}}]
+2025-09-14 22:06:51.153 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - {'error': {'message': "Invalid type for 'messages[1].content': expected one of a string or array of objects, but got an object instead.", 'type': 'invalid_request_error', 'param': 'messages[1].content', 'code': 'invalid_type'}}
+2025-09-14 22:06:53.593 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - {'error': {'message': "Invalid type for 'messages[1].content': expected one of a string or array of objects, but got an object instead.", 'type': 'invalid_request_error', 'param': 'messages[1].content', 'code': 'invalid_type'}}
+2025-09-14 22:07:30.723 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - [{'error': {'code': 400, 'message': 'Expected string or list of content parts, got: {"question":"머신러닝이란 무엇인가요?","user_id":"test_user","session_id":"test_session"}', 'status': 'INVALID_ARGUMENT'}}]
+2025-09-14 22:07:34.054 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - [{'error': {'code': 400, 'message': 'Expected string or list of content parts, got: {"question":"기계학습의 종류는?","user_id":"test_user","session_id":"test_session"}', 'status': 'INVALID_ARGUMENT'}}]
+2025-09-14 22:07:36.849 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - [{'error': {'code': 400, 'message': 'Expected string or list of content parts, got: {"session_id":"test_session","user_id":"test_user","question":"지도학습과 비지도학습의 차이점은?"}', 'status': 'INVALID_ARGUMENT'}}]
+2025-09-14 22:07:39.116 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - {'error': {'message': "Invalid type for 'messages[1].content': expected one of a string or array of objects, but got an object instead.", 'type': 'invalid_request_error', 'param': 'messages[1].content', 'code': 'invalid_type'}}
+2025-09-14 22:07:41.675 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: LLM error: All LLM providers failed. Last error: Error code: 400 - {'error': {'message': "Invalid type for 'messages[1].content': expected one of a string or array of objects, but got an object instead.", 'type': 'invalid_request_error', 'param': 'messages[1].content', 'code': 'invalid_type'}}
+2025-09-14 22:29:13.077 | ERROR    | app.memory.memory_manager:setup_production_system:77 | 메모리 시스템 초기화 실패: invalid DSN: scheme is expected to be either "postgresql" or "postgres", got 'postgresql+asyncpg'
+2025-09-14 22:29:13.077 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: invalid DSN: scheme is expected to be either "postgresql" or "postgres", got 'postgresql+asyncpg'
+2025-09-14 22:29:13.080 | ERROR    | app.memory.memory_manager:setup_production_system:77 | 메모리 시스템 초기화 실패: invalid DSN: scheme is expected to be either "postgresql" or "postgres", got 'postgresql+asyncpg'
+2025-09-14 22:29:13.080 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: invalid DSN: scheme is expected to be either "postgresql" or "postgres", got 'postgresql+asyncpg'
+2025-09-14 22:31:01.362 | ERROR    | app.memory.memory_manager:setup_production_system:77 | 메모리 시스템 초기화 실패: AsyncPostgresSaver.__init__() got an unexpected keyword argument 'table_name'
+2025-09-14 22:31:01.362 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: AsyncPostgresSaver.__init__() got an unexpected keyword argument 'table_name'
+2025-09-14 22:31:01.389 | ERROR    | app.memory.memory_manager:setup_production_system:77 | 메모리 시스템 초기화 실패: AsyncPostgresSaver.__init__() got an unexpected keyword argument 'table_name'
+2025-09-14 22:31:01.389 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: AsyncPostgresSaver.__init__() got an unexpected keyword argument 'table_name'
+2025-09-14 22:32:09.769 | ERROR    | app.memory.memory_manager:setup_production_system:75 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.pool.PoolConnectionProxy'>
+2025-09-14 22:32:09.769 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.pool.PoolConnectionProxy'>
+2025-09-14 22:32:09.797 | ERROR    | app.memory.memory_manager:setup_production_system:75 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.pool.PoolConnectionProxy'>
+2025-09-14 22:32:09.797 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.pool.PoolConnectionProxy'>
+2025-09-14 22:32:27.626 | ERROR    | app.memory.memory_manager:setup_production_system:75 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.connection.Connection'>
+2025-09-14 22:32:27.626 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.connection.Connection'>
+2025-09-14 22:32:27.642 | ERROR    | app.memory.memory_manager:setup_production_system:75 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.connection.Connection'>
+2025-09-14 22:32:27.643 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'asyncpg.connection.Connection'>
+2025-09-14 22:34:07.297 | ERROR    | app.memory.memory_manager:setup_production_system:70 | 메모리 시스템 초기화 실패: module 'psycopg' has no attribute 'AsyncConnectionPool'
+2025-09-14 22:34:07.297 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: module 'psycopg' has no attribute 'AsyncConnectionPool'
+2025-09-14 22:34:07.297 | ERROR    | app.memory.memory_manager:setup_production_system:70 | 메모리 시스템 초기화 실패: module 'psycopg' has no attribute 'AsyncConnectionPool'
+2025-09-14 22:34:07.298 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: module 'psycopg' has no attribute 'AsyncConnectionPool'
+2025-09-14 22:34:29.235 | ERROR    | app.memory.memory_manager:setup_production_system:71 | 메모리 시스템 초기화 실패: PostgresStore.__init__() got an unexpected keyword argument 'connection_string'
+2025-09-14 22:34:29.235 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: PostgresStore.__init__() got an unexpected keyword argument 'connection_string'
+2025-09-14 22:34:29.248 | ERROR    | app.memory.memory_manager:setup_production_system:71 | 메모리 시스템 초기화 실패: PostgresStore.__init__() got an unexpected keyword argument 'connection_string'
+2025-09-14 22:34:29.248 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: PostgresStore.__init__() got an unexpected keyword argument 'connection_string'
+2025-09-14 22:34:56.447 | ERROR    | app.memory.memory_manager:setup_production_system:70 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'psycopg_pool.pool_async.AsyncConnectionPool'>
+2025-09-14 22:34:56.447 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'psycopg_pool.pool_async.AsyncConnectionPool'>
+2025-09-14 22:34:56.462 | ERROR    | app.memory.memory_manager:setup_production_system:70 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'psycopg_pool.pool_async.AsyncConnectionPool'>
+2025-09-14 22:34:56.462 | ERROR    | app.workflows.graphs.memory_chat_workflow:initialize_memory_system:82 | 메모리 시스템 초기화 실패: Invalid connection type: <class 'psycopg_pool.pool_async.AsyncConnectionPool'>
+2025-09-14 22:35:34.872 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:35:34.873 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:35:53.539 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:35:53.539 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:07.428 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:36:07.429 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:21.093 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:36:21.094 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:39.167 | ERROR    | app.memory.session_manager:list_user_sessions:188 | 사용자 세션 목록 조회 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:39.168 | ERROR    | app.memory.session_manager:list_user_sessions:188 | 사용자 세션 목록 조회 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:39.169 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:39.231 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:36:39.231 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:48.385 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:36:48.386 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:36:59.478 | ERROR    | app.memory.memory_manager:get_recent_messages:314 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:36:59.479 | ERROR    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:37:10.246 | ERROR    | app.memory.session_manager:list_user_sessions:188 | 사용자 세션 목록 조회 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:37:47.774 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:38:07.638 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:38:25.284 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:38:36.798 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:38:58.203 | ERROR    | app.memory.session_manager:list_user_sessions:188 | 사용자 세션 목록 조회 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:38:58.204 | ERROR    | app.memory.session_manager:list_user_sessions:188 | 사용자 세션 목록 조회 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:38:58.281 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:39:08.806 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:39:19.617 | ERROR    | app.memory.memory_manager:get_recent_messages:317 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:39:29.724 | ERROR    | app.memory.session_manager:list_user_sessions:188 | 사용자 세션 목록 조회 실패: BaseStore.search() got an unexpected keyword argument 'namespace'
+2025-09-14 22:43:09.270 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:43:30.043 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:43:46.442 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:44:17.938 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:44:35.960 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:44:46.522 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:44:58.040 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:45:41.064 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:45:56.207 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:49:00.389 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:49:10.688 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:49:25.018 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:49:39.015 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:49:55.539 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:50:08.210 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:50:19.613 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:50:33.344 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:51:20.453 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:51:32.567 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:51:46.934 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:52:00.441 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:52:08.177 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:52:20.343 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:52:36.334 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:52:48.998 | ERROR    | app.memory.memory_manager:get_recent_messages:318 | 최근 메시지 조회 실패: argument of type 'builtin_function_or_method' is not iterable
+2025-09-14 22:55:41.831 | ERROR    | app.workflows.nodes.general:generate_response:94 | 일반 답변 생성 실패: object of type 'NoneType' has no len()
+2025-09-14 23:10:40.468 | ERROR    | app.workflows.nodes.general:generate_response:104 | 일반 답변 생성 실패: Template formatting error: '% if memory %'
+2025-09-14 23:10:45.918 | ERROR    | app.workflows.nodes.general:generate_response:104 | 일반 답변 생성 실패: Template formatting error: '% if memory %'
+2025-09-14 23:10:50.477 | ERROR    | app.workflows.nodes.general:generate_response:104 | 일반 답변 생성 실패: Template formatting error: '% if memory %'
+2025-09-14 23:11:03.694 | ERROR    | app.workflows.nodes.general:generate_response:104 | 일반 답변 생성 실패: Template formatting error: '% if memory %'
+2025-09-14 23:11:08.647 | ERROR    | app.workflows.nodes.general:generate_response:104 | 일반 답변 생성 실패: Template formatting error: '% if memory %'
+2025-09-14 23:11:14.139 | ERROR    | app.workflows.nodes.general:generate_response:104 | 일반 답변 생성 실패: Template formatting error: '% if memory %'
+2025-09-14 23:18:28.847 | ERROR    | app.workflows.nodes.general:generate_response:103 | 일반 답변 생성 실패: LLM이 응답을 생성하지 못했습니다 (None 반환)
