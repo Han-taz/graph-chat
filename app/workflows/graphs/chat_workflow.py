@@ -17,12 +17,11 @@ logger = get_logger(__name__)
 
 
 class ChatState(TypedDict):
-    """챗봇 워크플로우 상태 - 메모리 시스템 통합"""
+    """챗봇 워크플로우 상태"""
 
     # 입력
     question: str
     user_id: Optional[str]
-    org_id: Optional[str]  # 조직 ID 추가
     session_id: Optional[str]
     user_location: Optional[str]  # 사용자 위치 정보
 
@@ -43,15 +42,6 @@ class ChatState(TypedDict):
     document_search_results: Optional[List[Dict]]  # 문서 검색 결과
     document_search_context: Optional[str]  # 문서 검색 컨텍스트
 
-    # 메모리 및 컨텍스트 관리
-    conversation_context: Optional[Dict[str, Any]]  # 종합 대화 컨텍스트
-    recent_memories: Optional[List[Dict[str, Any]]]  # 관련 장기 메모리
-    user_profile: Optional[Dict[str, Any]]  # 사용자 프로필
-    context_summary: Optional[str]  # 컨텍스트 요약
-
-    # 기존 이름 유지 (하위 호환성)
-    conversation_history: Optional[List[Dict[str, Any]]]  # 이전 대화 기록
-
     # 응답
     response: Optional[str]
     response_metadata: Optional[Dict[str, Any]]
@@ -61,7 +51,6 @@ class ChatState(TypedDict):
     last_node: Optional[str]
     error: Optional[str]
     execution_path: Annotated[List[str], operator.add]  # 실행 경로 추적
-    memory_stored: Optional[bool]  # 메모리 저장 여부
 
 
 class ChatWorkflow:
@@ -218,7 +207,7 @@ class ChatWorkflow:
         optimized_query = await optimizer.optimize(
             query=question,
             intent=intent,
-            context=state.get("conversation_history"),
+            context=None,
             user_location=state.get("user_location", "서울"),  # 기본값: 서울
             timestamp=self._get_timestamp_obj(),
         )

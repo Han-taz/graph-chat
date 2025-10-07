@@ -6553,3 +6553,23 @@ Remember: Check the memory/context before saying you don't know something!
 2025-09-14 23:19:22.597 | INFO     | app.workflows.graphs.memory_chat_workflow:run:538 | 메모리 워크플로우 완료 - 경로: load_context -> classify_intent -> generate_response -> store_memory
 2025-09-14 23:19:22.687 | DEBUG    | app.memory.memory_manager:search_user_memories:213 | 사용자 메모리 검색 완료: test_org2/memory_test_user2, 3개 결과
 2025-09-14 23:19:22.688 | INFO     | app.memory.memory_manager:close:80 | 메모리 시스템 연결 종료
+2025-10-07 23:50:22.378 | INFO     | app.core.logging:setup_logging:122 | Logging configured - Level: DEBUG, Production: False
+2025-10-07 23:50:22.378 | INFO     | app.core.logging:setup_development_logging:150 | Development logging configured
+2025-10-07 23:50:22.672 | INFO     | app.core.logging:setup_logging:122 | Logging configured - Level: DEBUG, Production: False
+2025-10-07 23:50:22.672 | INFO     | app.core.logging:setup_development_logging:150 | Development logging configured
+2025-10-07 23:50:22.704 | DEBUG    | app.workflows.clients.provider_manager:_init_azure:63 | Azure OpenAI provider initialized
+2025-10-07 23:50:22.714 | DEBUG    | app.workflows.clients.provider_manager:_init_gemini:78 | Gemini provider initialized
+2025-10-07 23:50:22.714 | INFO     | app.workflows.clients.provider_manager:initialize_providers:43 | Providers initialized: primary=LLMProvider.AZURE, fallbacks=[<LLMProvider.GEMINI: 'gemini'>, <LLMProvider.OPENAI: 'openai'>]
+2025-10-07 23:50:22.714 | INFO     | app.workflows.clients.base_client:_initialize:89 | LLMClient initialized with primary=LLMProvider.AZURE, fallbacks=[<LLMProvider.GEMINI: 'gemini'>, <LLMProvider.OPENAI: 'openai'>]
+2025-10-07 23:50:22.714 | INFO     | app.workflows.clients.base_client:generate:217 | Attempting generation with LLMProvider.AZURE
+2025-10-07 23:50:26.941 | INFO     | app.workflows.clients.base_client:generate:241 | Successfully generated response with LLMProvider.AZURE
+2025-10-07 23:50:26.942 | INFO     | app.workflows.clients.streaming:stream_generate:46 | Attempting streaming with LLMProvider.AZURE
+2025-10-07 23:50:30.726 | INFO     | app.workflows.clients.streaming:stream_generate:66 | Successfully streamed response with LLMProvider.AZURE
+2025-10-07 23:50:30.726 | INFO     | app.workflows.clients.structured_output:generate_structured:63 | Attempting structured generation with LLMProvider.AZURE
+2025-10-07 23:50:32.812 | INFO     | app.workflows.clients.structured_output:_try_native_structured_output:155 | Successfully generated structured response with LLMProvider.AZURE
+2025-10-07 23:50:32.812 | WARNING  | app.workflows.clients.health_monitor:record_failure:71 | Circuit breaker opened for LLMProvider.AZURE after 2 failures. Will retry at 2025-10-07 23:51:02.812318
+2025-10-07 23:50:32.812 | WARNING  | app.workflows.clients.health_monitor:record_failure:71 | Circuit breaker opened for LLMProvider.AZURE after 3 failures. Will retry at 2025-10-07 23:51:02.812433
+2025-10-07 23:50:32.812 | INFO     | app.workflows.clients.base_client:generate:217 | Attempting generation with LLMProvider.GEMINI
+2025-10-07 23:50:33.687 | INFO     | app.workflows.clients.base_client:generate:241 | Successfully generated response with LLMProvider.GEMINI
+2025-10-07 23:50:33.688 | DEBUG    | app.workflows.clients.provider_manager:close_all:107 | Closed LLMProvider.AZURE client
+2025-10-07 23:50:33.688 | DEBUG    | app.workflows.clients.provider_manager:close_all:107 | Closed LLMProvider.GEMINI client

@@ -7,15 +7,13 @@ from sqlalchemy.ext.asyncio import (
     async_sessionmaker,
     create_async_engine,
 )
-from sqlalchemy.pool import QueuePool
 
 from app.core.config import settings
 
 # Create async engine with proper connection pooling
 engine = create_async_engine(
-    settings.database_url_computed,
+    settings.DATABASE_URL,
     echo=False,  # Set to True for SQL logging in development
-    poolclass=QueuePool,  # Use connection pooling for better performance
     pool_size=10,  # Number of connections to maintain
     max_overflow=20,  # Additional connections beyond pool_size
     pool_pre_ping=True,  # Verify connections before use

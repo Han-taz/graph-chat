@@ -11,3 +11,6 @@ wheels/
 .claude
 /jupyter
 .env
+
+# Personal documentation
+GIT_COMMIT_GUIDE.md
